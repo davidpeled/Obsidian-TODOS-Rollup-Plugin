@@ -4,6 +4,8 @@ All notable changes to this project are documented here. The format is based on 
 
 ## [Unreleased]
 
+- CI: new Security workflow (npm audit, PR dependency review, CodeQL for TypeScript and GitHub Actions), also run weekly.
+
 ## [1.0.2]
 
 - Settings tab no longer reads `Plugin.settings`, which exists only in Obsidian 1.13.0 and newer.
