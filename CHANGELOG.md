@@ -4,6 +4,8 @@ All notable changes to this project are documented here. The format is based on 
 
 ## [Unreleased]
 
+## [1.0.4]
+
 - CI: new Security workflow (npm audit, PR dependency review, CodeQL for TypeScript and GitHub Actions), also run weekly.
 
 ## [1.0.2]
