@@ -11,6 +11,9 @@ jobs:
         with:
           node-version: 24
           cache: npm
+      # CHANGELOG.md must have an entry for the version in manifest.json, so a version change ships with its notes.
+      - name: Changelog has an entry for the version
+        run: npm run check:changelog
       - run: npm ci
       - run: npm run lint
       - run: npm run typecheck
