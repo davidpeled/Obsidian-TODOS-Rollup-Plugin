@@ -35,7 +35,7 @@ CI runs the same commands. Please also:
 
 ## Releasing (maintainers)
 
-1. Update `CHANGELOG.md`.
+1. Update `CHANGELOG.md`: move the Unreleased notes under a `## [x.y.z] - YYYY-MM-DD` heading for the new version. CI (`npm run check:changelog`) fails a version bump that has no entry.
 2. Bump the version in a pull request: `npm version <x.y.z> --no-git-tag-version` updates `package.json`, `manifest.json` and `versions.json`.
 3. Merge it. The Release workflow runs on `main`, and if no release for that version exists yet, it builds the plugin, tags the commit with the exact version (no `v` prefix, as Obsidian requires) and publishes a GitHub release with `main.js`, `manifest.json` and `styles.css`.
 

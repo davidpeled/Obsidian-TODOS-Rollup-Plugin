@@ -5,6 +5,7 @@ All notable changes to this project are documented here. The format is based on 
 ## [Unreleased]
 
 - Docs: the changelog now covers every release, with dates and links to the pull requests, including the missing 1.0.3 entry.
+- CI: new `npm run check:changelog` step fails when `CHANGELOG.md` has no entry for the version in `manifest.json`, so a version bump can't merge without its notes.
 
 ## [1.0.4] - 2026-11-30
 
