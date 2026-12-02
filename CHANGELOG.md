@@ -4,6 +4,9 @@ All notable changes to this project are documented here. The format is based on 
 
 ## [Unreleased]
 
+- Security: updates `ws` (dev, via `happy-dom`) to fix GHSA-37g9-w4hg-h9qr, a memory exhaustion DoS. Test tooling only; the shipped plugin never included it.
+- CI: adds `.github/dependabot.yml` for weekly npm and monthly GitHub Actions updates (#10).
+
 ## [1.0.5] - 2026-12-01
 
 - Security: updates the demo's `vite` dev dependency from 8.3.6 to 8.4.0, fixing CVE-2026-140097 (GHSA-p4f5-76q4-ffq7), a remote code execution in the Vite development server (affected 8.3.0 to 8.3.6). The shipped plugin never included Vite; only the local browser demo (`npm start`) used it.
