@@ -41,7 +41,7 @@ jobs:
           else
             echo "exists=false" >> "$GITHUB_OUTPUT"
           fi
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         if: steps.exists.outputs.exists == 'false'
         with:
           node-version: 24
