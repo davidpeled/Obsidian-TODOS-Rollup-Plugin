@@ -36,11 +36,11 @@
   "author": "David Peled",
   "devDependencies": {
     "@happy-dom/global-registrator": "^21.0.4",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
     "happy-dom": "^21.0.4",
     "obsidian": "^1.14.4",
-    "oxlint": "^1.92.0",
+    "oxlint": "^1.95.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.0"
   },
